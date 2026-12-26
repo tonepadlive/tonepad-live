@@ -1,0 +1,16 @@
+TimGM6mb.sf2
+
+Copyright (C) 2004 Tim Brechbill (https://www.timbrechbill.com)
+Copyright (C) 2010 David Bolton
+
+This SoundFont is free software; you can redistribute it and/or modify it
+under the terms of the GNU General Public License, version 2, as published by
+the Free Software Foundation. It is distributed WITHOUT ANY WARRANTY.
+The full text of the license is in COPYING.txt.
+
+This is an unmodified copy of the file in the MuseScore source repository:
+https://github.com/musescore/musescore-old (mscore/share/sound/TimGM6mb.sf2)
+The .sf2 file can be opened and edited directly with any SoundFont editor.
+
+Copyright and license information as recorded by Debian:
+https://metadata.ftp-master.debian.org/changelogs/main/t/timgm6mb-soundfont/stable_copyright

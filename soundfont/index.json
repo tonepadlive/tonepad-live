@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "updated": "2026-12-24",
+  "soundfonts": [
+    {
+      "id": "generaluser-gs",
+      "name": "GeneralUser GS",
+      "author": "S. Christian Collins",
+      "version": "2.0.3",
+      "file": "generaluser-gs/GeneralUser-GS-2.0.3.sf2",
+      "bytes": 32319396,
+      "sha256": "9575028c7a1f589f5770fccc8cff2734566af40cd26ed836944e9a5152688cfe",
+      "license": "GeneralUser GS License v2.0",
+      "licenseFile": "generaluser-gs/LICENSE.txt",
+      "website": "https://www.schristiancollins.com"
+    },
+    {
+      "id": "timgm6mb",
+      "name": "TimGM6mb",
+      "author": "Tim Brechbill, David Bolton",
+      "version": "",
+      "file": "timgm6mb/TimGM6mb.sf2",
+      "bytes": 5969788,
+      "sha256": "c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854",
+      "license": "GPL-2.0-only",
+      "licenseFile": "timgm6mb/COPYING.txt",
+      "website": "https://www.timbrechbill.com"
+    }
+  ]
+}
