@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "updated": "2026-12-30",
+  "models": [
+    {
+      "id": "basic-pitch",
+      "name": "Basic Pitch",
+      "version": "0.4.0",
+      "author": "Spotify AB",
+      "structure": 1,
+      "file": "basic-pitch/basic-pitch-0.4.0.onnx",
+      "bytes": 230444,
+      "sha256": "2c3c1d144bfa61ad236e92e169c13535c880469a12a047d4e73451f2c059a0ec",
+      "license": "Apache License 2.0",
+      "licenseFile": "basic-pitch/LICENSE.txt",
+      "website": "https://github.com/spotify/basic-pitch",
+      "changes": {
+        "it": "",
+        "en": "",
+        "es": ""
+      }
+    }
+  ]
+}
